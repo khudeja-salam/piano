@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Playable Piano App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>Playable Piano App 🎹</h1>
+
+  <button id="startBtn">Start Piano</button>
+
+  <!-- Piano is disabled until audio starts -->
+  <div class="piano disabled">
+    <div class="key white" data-note="C"></div>
+    <div class="key black" data-note="Csharp" style="left:45px"></div>
+
+    <div class="key white" data-note="D"></div>
+    <div class="key black" data-note="Dsharp" style="left:105px"></div>
+
+    <div class="key white" data-note="E"></div>
+
+    <div class="key white" data-note="F"></div>
+    <div class="key black" data-note="Fsharp" style="left:225px"></div>
+
+    <div class="key white" data-note="G"></div>
+    <div class="key black" data-note="Gsharp" style="left:285px"></div>
+
+    <div class="key white" data-note="A"></div>
+    <div class="key black" data-note="Asharp" style="left:345px"></div>
+
+    <div class="key white" data-note="B"></div>
+  </div>
+
+  <!-- Tone.js -->
+  <script src="https://unpkg.com/tone@14.7.77/build/Tone.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

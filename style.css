@@ -1,0 +1,84 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #2f3b46;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+h1 {
+  color: white;
+  margin-bottom: 20px;
+}
+
+button {
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-bottom: 20px;
+  border-radius: 5px;
+  border: none;
+}
+
+/* Piano container */
+.piano {
+  position: relative;
+  width: 420px;
+  height: 180px;
+  background: #1e252b;
+  padding: 15px;
+  border-radius: 10px;
+  display: flex;
+}
+
+
+/* Disabled state */
+.piano.disabled {
+  opacity: 0.5;
+  pointer-events: none;
+}
+
+/* Keys */
+.key {
+  cursor: pointer;
+}
+
+/* White keys */
+.white {
+  width: 60px;
+  height: 150px;
+  background: white;
+  border: 1px solid #ccc;
+  border-radius: 0 0 6px 6px;
+  position: relative;
+  
+}
+
+.white:active {
+  background: #ddd;
+}
+
+/* Black keys */
+.black {
+  position: absolute;
+  width: 40px;
+  height: 90px;
+  background: black;
+  top: 15px;
+  border-radius: 0 0 5px 5px;
+  z-index: 3;
+  pointer-events: auto;
+}
+
+
+.black:active {
+  background: #444;
+}
